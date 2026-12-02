@@ -7,5 +7,5 @@ int main(){  //int(integer) is a data type ,  main() is function
 
     cout<<"hello world";  //printing hello world using cout 
 
-    return 0;   // succeful running of program
+    return 0;   // succeful running of program 
 }
